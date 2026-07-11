@@ -1,0 +1,40 @@
+﻿# .gitignore for stock-detector project
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+*.exe
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend generated
+backend/static/
+backend/static_data.py
+backend/gen_static.py
+backend/gen_all.py
+backend/gen_hk.py
+backend/hk_data.py
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv
+venv/

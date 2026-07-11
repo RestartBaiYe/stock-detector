@@ -1,0 +1,9 @@
+﻿fastapi==0.115.6
+uvicorn[standard]==0.34.0
+yfinance==0.2.54
+akshare==1.16.72
+pandas>=2.2.0
+numpy>=2.0.0
+scipy>=1.14.0
+plotly>=5.24.0
+httpx>=0.28.0
