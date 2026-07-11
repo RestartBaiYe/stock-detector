@@ -124,7 +124,7 @@ def fetch_stock(symbol, market="us", **kwargs):
     return df
 
 # ==== FastAPI ====
-app = FastAPI(title="Stock Detector", version="2.3.0")
+app = FastAPI(title="Stock Detector", version="0.1.0")
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_credentials=True, allow_methods=["*"], allow_headers=["*"])
 
 def _d2d(res):

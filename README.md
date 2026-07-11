@@ -65,3 +65,4 @@ cd frontend && npm run build
 python gen_static.py   # 生成 static_data.py
 pyinstaller --onedir --name StockDetector main.py
 ```
+
